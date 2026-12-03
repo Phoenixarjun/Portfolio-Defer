@@ -1,0 +1,45 @@
+[build]
+  command = "npm run build"
+  publish = "dist"
+
+[[redirects]]
+  from = "/"
+  to = "https://nareshba.dev/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/projects"
+  to = "https://nareshba.dev/projects"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/certifications"
+  to = "https://nareshba.dev/certifications"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/project/3"
+  to = "https://nareshba.dev/projects/salesnexus"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/project"
+  to = "https://nareshba.dev/projects"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/project/*"
+  to = "https://nareshba.dev/projects"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/*"
+  to = "https://nareshba.dev/"
+  status = 301
+  force = true
